@@ -1,0 +1,45 @@
+{
+  "updatedAt": "2026-12-31",
+  "version": 0,
+  "series": [
+    {
+      "id": "premier_padel",
+      "shortLabel": "Premier Padel",
+      "fullTitle": "Qatar Airways Premier Padel 2027",
+      "calendarSeason": 2027,
+      "standingsSeason": 2027,
+      "standingsSubtitle": "Official 2027 Calendar • FIP Points Race",
+      "accentHex": 4278220799,
+      "rounds": [],
+      "standings": [],
+      "results": [],
+      "pastRaces": []
+    },
+    {
+      "id": "fip_men",
+      "shortLabel": "FIP Men",
+      "fullTitle": "FIP Official Ranking — Men",
+      "calendarSeason": 2027,
+      "standingsSeason": 2027,
+      "standingsSubtitle": "Updated weekly every Monday via FIP",
+      "accentHex": 4278211276,
+      "rounds": [],
+      "standings": [],
+      "results": [],
+      "pastRaces": []
+    },
+    {
+      "id": "fip_women",
+      "shortLabel": "FIP Women",
+      "fullTitle": "FIP Official Ranking — Women",
+      "calendarSeason": 2027,
+      "standingsSeason": 2027,
+      "standingsSubtitle": "Updated weekly every Monday via FIP",
+      "accentHex": 4278237353,
+      "rounds": [],
+      "standings": [],
+      "results": [],
+      "pastRaces": []
+    }
+  ]
+}
