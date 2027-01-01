@@ -1,10 +1,8 @@
 name: Update Tournament Hub JSON
 
 on:
-  schedule:
-    # Every Sunday 22:00 UTC and Monday 07:00 UTC (weekly FIP ranking updates)
-    - cron: '0 22 * * 0'
-    - cron: '0 7 * * 1'
+  # Weekly scheduled updates run from Synology NAS because padelfip.com returns 403
+  # to GitHub Actions datacenter IPs. Manual trigger kept here for fallback/testing.
   workflow_dispatch:
 
 permissions:
