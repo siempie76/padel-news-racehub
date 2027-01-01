@@ -1,16 +1,401 @@
 {
-  "updatedAt": "2026-12-31",
-  "version": 0,
+  "updatedAt": "2027-01-01",
+  "version": 4,
   "series": [
     {
       "id": "premier_padel",
       "shortLabel": "Premier Padel",
       "fullTitle": "Qatar Airways Premier Padel 2027",
       "calendarSeason": 2027,
-      "standingsSeason": 2027,
-      "standingsSubtitle": "Official 2027 Calendar • FIP Points Race",
+      "standingsSeason": 2026,
+      "standingsSubtitle": "2026 Year-End Top 10 • Official FIP Points",
       "accentHex": 4278220799,
-      "rounds": [],
+      "rounds": [
+        {
+          "round": 1,
+          "name": "Abu Dhabi P1",
+          "venue": "Abu Dhabi Arena",
+          "location": "Abu Dhabi, UAE",
+          "countryFlag": "🇦🇪",
+          "dateRange": "15–21 Feb 2027",
+          "startIso": "2027-02-15",
+          "endIso": "2027-02-21",
+          "seriesId": "premier_padel",
+          "seriesShort": "PREMIER",
+          "isTripleCrown": false,
+          "badge": "P1",
+          "notes": "2027 Premier Padel season opener",
+          "winner": null
+        },
+        {
+          "round": 2,
+          "name": "Gijón P2",
+          "venue": "Palacio de Deportes",
+          "location": "Gijón, Spain",
+          "countryFlag": "🇪🇸",
+          "dateRange": "1–7 Mar 2027",
+          "startIso": "2027-03-01",
+          "endIso": "2027-03-07",
+          "seriesId": "premier_padel",
+          "seriesShort": "PREMIER",
+          "isTripleCrown": false,
+          "badge": "P2",
+          "notes": null,
+          "winner": null
+        },
+        {
+          "round": 3,
+          "name": "Cancún P2",
+          "venue": "Rafa Nadal Tennis Centre",
+          "location": "Cancún, Mexico",
+          "countryFlag": "🇲🇽",
+          "dateRange": "15–21 Mar 2027",
+          "startIso": "2027-03-15",
+          "endIso": "2027-03-21",
+          "seriesId": "premier_padel",
+          "seriesShort": "PREMIER",
+          "isTripleCrown": false,
+          "badge": "P2",
+          "notes": null,
+          "winner": null
+        },
+        {
+          "round": 4,
+          "name": "Miami P1",
+          "venue": "Miami Beach Convention Center",
+          "location": "Miami, USA",
+          "countryFlag": "🇺🇸",
+          "dateRange": "22–28 Mar 2027",
+          "startIso": "2027-03-22",
+          "endIso": "2027-03-28",
+          "seriesId": "premier_padel",
+          "seriesShort": "PREMIER",
+          "isTripleCrown": false,
+          "badge": "P1",
+          "notes": null,
+          "winner": null
+        },
+        {
+          "round": 5,
+          "name": "Qatar Major",
+          "venue": "Khalifa International Complex",
+          "location": "Doha, Qatar",
+          "countryFlag": "🇶🇦",
+          "dateRange": "5–10 Apr 2027",
+          "startIso": "2027-04-05",
+          "endIso": "2027-04-10",
+          "seriesId": "premier_padel",
+          "seriesShort": "PREMIER",
+          "isTripleCrown": false,
+          "badge": "MAJOR",
+          "notes": "First Major of 2027",
+          "winner": null
+        },
+        {
+          "round": 6,
+          "name": "NewGiza P2",
+          "venue": "NewGiza Sports Club",
+          "location": "Cairo, Egypt",
+          "countryFlag": "🇪🇬",
+          "dateRange": "12–17 Apr 2027",
+          "startIso": "2027-04-12",
+          "endIso": "2027-04-17",
+          "seriesId": "premier_padel",
+          "seriesShort": "PREMIER",
+          "isTripleCrown": false,
+          "badge": "P2",
+          "notes": null,
+          "winner": null
+        },
+        {
+          "round": 7,
+          "name": "Brussels P2",
+          "venue": "Gare Maritime",
+          "location": "Brussels, Belgium",
+          "countryFlag": "🇧🇪",
+          "dateRange": "19–25 Apr 2027",
+          "startIso": "2027-04-19",
+          "endIso": "2027-04-25",
+          "seriesId": "premier_padel",
+          "seriesShort": "PREMIER",
+          "isTripleCrown": false,
+          "badge": "P2",
+          "notes": null,
+          "winner": null
+        },
+        {
+          "round": 8,
+          "name": "Asunción P2",
+          "venue": "SND Arena",
+          "location": "Asunción, Paraguay",
+          "countryFlag": "🇵🇾",
+          "dateRange": "3–9 May 2027",
+          "startIso": "2027-05-03",
+          "endIso": "2027-05-09",
+          "seriesId": "premier_padel",
+          "seriesShort": "PREMIER",
+          "isTripleCrown": false,
+          "badge": "P2",
+          "notes": null,
+          "winner": null
+        },
+        {
+          "round": 9,
+          "name": "Buenos Aires P1",
+          "venue": "Parque Roca",
+          "location": "Buenos Aires, Argentina",
+          "countryFlag": "🇦🇷",
+          "dateRange": "10–16 May 2027",
+          "startIso": "2027-05-10",
+          "endIso": "2027-05-16",
+          "seriesId": "premier_padel",
+          "seriesShort": "PREMIER",
+          "isTripleCrown": false,
+          "badge": "P1",
+          "notes": null,
+          "winner": null
+        },
+        {
+          "round": 10,
+          "name": "Italy Major",
+          "venue": "Foro Italico",
+          "location": "Rome, Italy",
+          "countryFlag": "🇮🇹",
+          "dateRange": "31 May – 6 Jun 2027",
+          "startIso": "2027-05-31",
+          "endIso": "2027-06-06",
+          "seriesId": "premier_padel",
+          "seriesShort": "PREMIER",
+          "isTripleCrown": false,
+          "badge": "MAJOR",
+          "notes": "Second Major of 2027",
+          "winner": null
+        },
+        {
+          "round": 11,
+          "name": "Bordeaux P2",
+          "venue": "Arkéa Arena",
+          "location": "Bordeaux, France",
+          "countryFlag": "🇫🇷",
+          "dateRange": "14–20 Jun 2027",
+          "startIso": "2027-06-14",
+          "endIso": "2027-06-20",
+          "seriesId": "premier_padel",
+          "seriesShort": "PREMIER",
+          "isTripleCrown": false,
+          "badge": "P2",
+          "notes": null,
+          "winner": null
+        },
+        {
+          "round": 12,
+          "name": "Valladolid P2",
+          "venue": "Plaza Mayor",
+          "location": "Valladolid, Spain",
+          "countryFlag": "🇪🇸",
+          "dateRange": "28 Jun – 4 Jul 2027",
+          "startIso": "2027-06-28",
+          "endIso": "2027-07-04",
+          "seriesId": "premier_padel",
+          "seriesShort": "PREMIER",
+          "isTripleCrown": false,
+          "badge": "P2",
+          "notes": null,
+          "winner": null
+        },
+        {
+          "round": 13,
+          "name": "Valencia P1",
+          "venue": "Roig Arena",
+          "location": "Valencia, Spain",
+          "countryFlag": "🇪🇸",
+          "dateRange": "12–18 Jul 2027",
+          "startIso": "2027-07-12",
+          "endIso": "2027-07-18",
+          "seriesId": "premier_padel",
+          "seriesShort": "PREMIER",
+          "isTripleCrown": false,
+          "badge": "P1",
+          "notes": null,
+          "winner": null
+        },
+        {
+          "round": 14,
+          "name": "Munich P2",
+          "venue": "SAP Garden",
+          "location": "Munich, Germany",
+          "countryFlag": "🇩🇪",
+          "dateRange": "19–25 Jul 2027",
+          "startIso": "2027-07-19",
+          "endIso": "2027-07-25",
+          "seriesId": "premier_padel",
+          "seriesShort": "PREMIER",
+          "isTripleCrown": false,
+          "badge": "P2",
+          "notes": "New venue: SAP Garden",
+          "winner": null
+        },
+        {
+          "round": 15,
+          "name": "London P1",
+          "venue": "O2 Arena",
+          "location": "London, UK",
+          "countryFlag": "🇬🇧",
+          "dateRange": "2–8 Aug 2027",
+          "startIso": "2027-08-02",
+          "endIso": "2027-08-08",
+          "seriesId": "premier_padel",
+          "seriesShort": "PREMIER",
+          "isTripleCrown": false,
+          "badge": "P1",
+          "notes": null,
+          "winner": null
+        },
+        {
+          "round": 16,
+          "name": "Madrid P1",
+          "venue": "Movistar Arena",
+          "location": "Madrid, Spain",
+          "countryFlag": "🇪🇸",
+          "dateRange": "30 Aug – 5 Sep 2027",
+          "startIso": "2027-08-30",
+          "endIso": "2027-09-05",
+          "seriesId": "premier_padel",
+          "seriesShort": "PREMIER",
+          "isTripleCrown": false,
+          "badge": "P1",
+          "notes": null,
+          "winner": null
+        },
+        {
+          "round": 17,
+          "name": "Paris Major",
+          "venue": "Roland-Garros",
+          "location": "Paris, France",
+          "countryFlag": "🇫🇷",
+          "dateRange": "6–12 Sep 2027",
+          "startIso": "2027-09-06",
+          "endIso": "2027-09-12",
+          "seriesId": "premier_padel",
+          "seriesShort": "PREMIER",
+          "isTripleCrown": false,
+          "badge": "MAJOR",
+          "notes": "Third Major of 2027",
+          "winner": null
+        },
+        {
+          "round": 18,
+          "name": "Málaga P1",
+          "venue": "Palacio Martín Carpena",
+          "location": "Málaga, Spain",
+          "countryFlag": "🇪🇸",
+          "dateRange": "20–26 Sep 2027",
+          "startIso": "2027-09-20",
+          "endIso": "2027-09-26",
+          "seriesId": "premier_padel",
+          "seriesShort": "PREMIER",
+          "isTripleCrown": false,
+          "badge": "P1",
+          "notes": null,
+          "winner": null
+        },
+        {
+          "round": 19,
+          "name": "Rotterdam P2",
+          "venue": "Ahoy Rotterdam",
+          "location": "Rotterdam, Netherlands",
+          "countryFlag": "🇳🇱",
+          "dateRange": "27 Sep – 3 Oct 2027",
+          "startIso": "2027-09-27",
+          "endIso": "2027-10-03",
+          "seriesId": "premier_padel",
+          "seriesShort": "PREMIER",
+          "isTripleCrown": false,
+          "badge": "P2",
+          "notes": null,
+          "winner": null
+        },
+        {
+          "round": 20,
+          "name": "Milano P1",
+          "venue": "Allianz Cloud",
+          "location": "Milan, Italy",
+          "countryFlag": "🇮🇹",
+          "dateRange": "4–10 Oct 2027",
+          "startIso": "2027-10-04",
+          "endIso": "2027-10-10",
+          "seriesId": "premier_padel",
+          "seriesShort": "PREMIER",
+          "isTripleCrown": false,
+          "badge": "P1",
+          "notes": null,
+          "winner": null
+        },
+        {
+          "round": 21,
+          "name": "Durban P1",
+          "venue": "Durban Arena",
+          "location": "Durban, South Africa",
+          "countryFlag": "🇿🇦",
+          "dateRange": "25–31 Oct 2027",
+          "startIso": "2027-10-25",
+          "endIso": "2027-10-31",
+          "seriesId": "premier_padel",
+          "seriesShort": "PREMIER",
+          "isTripleCrown": false,
+          "badge": "P1",
+          "notes": "New host city in 2027",
+          "winner": null
+        },
+        {
+          "round": 22,
+          "name": "Dubai P1",
+          "venue": "Hamdan Sports Complex",
+          "location": "Dubai, UAE",
+          "countryFlag": "🇦🇪",
+          "dateRange": "8–14 Nov 2027",
+          "startIso": "2027-11-08",
+          "endIso": "2027-11-14",
+          "seriesId": "premier_padel",
+          "seriesShort": "PREMIER",
+          "isTripleCrown": false,
+          "badge": "P1",
+          "notes": null,
+          "winner": null
+        },
+        {
+          "round": 23,
+          "name": "Mexico Major",
+          "venue": "Arena GNP Seguros",
+          "location": "Acapulco, Mexico",
+          "countryFlag": "🇲🇽",
+          "dateRange": "22–28 Nov 2027",
+          "startIso": "2027-11-22",
+          "endIso": "2027-11-28",
+          "seriesId": "premier_padel",
+          "seriesShort": "PREMIER",
+          "isTripleCrown": false,
+          "badge": "MAJOR",
+          "notes": "Regular-season finale",
+          "winner": null
+        },
+        {
+          "round": 24,
+          "name": "Premier Padel Finals",
+          "venue": "Palau Sant Jordi",
+          "location": "Barcelona, Spain",
+          "countryFlag": "🇪🇸",
+          "dateRange": "6–12 Dec 2027",
+          "startIso": "2027-12-06",
+          "endIso": "2027-12-12",
+          "seriesId": "premier_padel",
+          "seriesShort": "PREMIER",
+          "isTripleCrown": false,
+          "badge": "FINALS",
+          "notes": "2027 Season Finale — Top 16 men & women",
+          "winner": null
+        }
+      ],
       "standings": [],
       "results": [],
       "pastRaces": []
@@ -21,12 +406,389 @@
       "fullTitle": "FIP Official Ranking — Men",
       "calendarSeason": 2027,
       "standingsSeason": 2027,
-      "standingsSubtitle": "Updated weekly every Monday via FIP",
+      "standingsSubtitle": "Official Top 20 • Updated Weekly via FIP",
       "accentHex": 4278211276,
       "rounds": [],
-      "standings": [],
-      "results": [],
-      "pastRaces": []
+      "standings": [
+        {
+          "position": 1,
+          "rider": "Arturo Coello",
+          "countryFlag": "🇪🇸",
+          "countryCode": "ESP",
+          "team": "Coello / Tapia",
+          "points": 19720,
+          "gapToLeader": 0,
+          "seriesId": "fip_men"
+        },
+        {
+          "position": 1,
+          "rider": "Agustin Tapia",
+          "countryFlag": "🇦🇷",
+          "countryCode": "ARG",
+          "team": "Coello / Tapia",
+          "points": 19720,
+          "gapToLeader": 0,
+          "seriesId": "fip_men"
+        },
+        {
+          "position": 3,
+          "rider": "Alejandro Galan",
+          "countryFlag": "🇪🇸",
+          "countryCode": "ESP",
+          "team": "Galán / Chingotto",
+          "points": 12580,
+          "gapToLeader": -7140,
+          "seriesId": "fip_men"
+        },
+        {
+          "position": 3,
+          "rider": "Federico Chingotto",
+          "countryFlag": "🇦🇷",
+          "countryCode": "ARG",
+          "team": "Galán / Chingotto",
+          "points": 12580,
+          "gapToLeader": -7140,
+          "seriesId": "fip_men"
+        },
+        {
+          "position": 5,
+          "rider": "Juan Lebron",
+          "countryFlag": "🇪🇸",
+          "countryCode": "ESP",
+          "team": "Lebrón / Augsburger",
+          "points": 9430,
+          "gapToLeader": -10290,
+          "seriesId": "fip_men"
+        },
+        {
+          "position": 5,
+          "rider": "Leandro Augsburger",
+          "countryFlag": "🇦🇷",
+          "countryCode": "ARG",
+          "team": "Lebrón / Augsburger",
+          "points": 9430,
+          "gapToLeader": -10290,
+          "seriesId": "fip_men"
+        },
+        {
+          "position": 7,
+          "rider": "Franco Stupaczuk",
+          "countryFlag": "🇦🇷",
+          "countryCode": "ARG",
+          "team": "FIP Tour",
+          "points": 5800,
+          "gapToLeader": -13920,
+          "seriesId": "fip_men"
+        },
+        {
+          "position": 8,
+          "rider": "Miguel Yanguas",
+          "countryFlag": "🇪🇸",
+          "countryCode": "ESP",
+          "team": "FIP Tour",
+          "points": 4860,
+          "gapToLeader": -14860,
+          "seriesId": "fip_men"
+        },
+        {
+          "position": 9,
+          "rider": "Jon Sanz",
+          "countryFlag": "🇪🇸",
+          "countryCode": "ESP",
+          "team": "FIP Tour",
+          "points": 4780,
+          "gapToLeader": -14940,
+          "seriesId": "fip_men"
+        },
+        {
+          "position": 10,
+          "rider": "Francisco Navarro",
+          "countryFlag": "🇪🇸",
+          "countryCode": "ESP",
+          "team": "FIP Tour",
+          "points": 4770,
+          "gapToLeader": -14950,
+          "seriesId": "fip_men"
+        },
+        {
+          "position": 11,
+          "rider": "Martin Di Nenno",
+          "countryFlag": "🇦🇷",
+          "countryCode": "ARG",
+          "team": "FIP Tour",
+          "points": 4520,
+          "gapToLeader": -15200,
+          "seriesId": "fip_men"
+        },
+        {
+          "position": 12,
+          "rider": "Francisco Guerrero",
+          "countryFlag": "🇪🇸",
+          "countryCode": "ESP",
+          "team": "FIP Tour",
+          "points": 4430,
+          "gapToLeader": -15290,
+          "seriesId": "fip_men"
+        },
+        {
+          "position": 13,
+          "rider": "Gonzalo Alfonso",
+          "countryFlag": "🇦🇷",
+          "countryCode": "ARG",
+          "team": "FIP Tour",
+          "points": 4225,
+          "gapToLeader": -15495,
+          "seriesId": "fip_men"
+        },
+        {
+          "position": 14,
+          "rider": "Valentino Gabriel Libaak",
+          "countryFlag": "🇦🇷",
+          "countryCode": "ARG",
+          "team": "FIP Tour",
+          "points": 4135,
+          "gapToLeader": -15585,
+          "seriesId": "fip_men"
+        },
+        {
+          "position": 15,
+          "rider": "Juan Tello",
+          "countryFlag": "🇦🇷",
+          "countryCode": "ARG",
+          "team": "FIP Tour",
+          "points": 3980,
+          "gapToLeader": -15740,
+          "seriesId": "fip_men"
+        },
+        {
+          "position": 16,
+          "rider": "Maximiliano Arce Simo",
+          "countryFlag": "🇦🇷",
+          "countryCode": "ARG",
+          "team": "FIP Tour",
+          "points": 3820,
+          "gapToLeader": -15900,
+          "seriesId": "fip_men"
+        },
+        {
+          "position": 17,
+          "rider": "Lucas Bergamini",
+          "countryFlag": "🇧🇷",
+          "countryCode": "BRA",
+          "team": "FIP Tour",
+          "points": 3615,
+          "gapToLeader": -16105,
+          "seriesId": "fip_men"
+        },
+        {
+          "position": 18,
+          "rider": "Javier Leal",
+          "countryFlag": "🇪🇸",
+          "countryCode": "ESP",
+          "team": "FIP Tour",
+          "points": 3575,
+          "gapToLeader": -16145,
+          "seriesId": "fip_men"
+        },
+        {
+          "position": 19,
+          "rider": "Juanlu Esbri",
+          "countryFlag": "🇪🇸",
+          "countryCode": "ESP",
+          "team": "FIP Tour",
+          "points": 3490,
+          "gapToLeader": -16230,
+          "seriesId": "fip_men"
+        },
+        {
+          "position": 20,
+          "rider": "Jeronimo Gonzalez",
+          "countryFlag": "🇪🇸",
+          "countryCode": "ESP",
+          "team": "FIP Tour",
+          "points": 3470,
+          "gapToLeader": -16250,
+          "seriesId": "fip_men"
+        }
+      ],
+      "results": [
+        {
+          "seriesId": "fip_men",
+          "seriesShort": "MEN",
+          "eventName": "Premier Padel Finals (Men)",
+          "venue": "Palau Sant Jordi • Barcelona",
+          "dateDisplay": "13 Dec 2026",
+          "season": 2026,
+          "sourceUrl": "https://premierpadel.com",
+          "entries": [
+            {
+              "position": 1,
+              "rider": "Lebrón / Augsburger",
+              "countryFlag": "🇪🇸",
+              "countryCode": "ESP",
+              "team": "Champions • 2h 45m",
+              "points": null,
+              "note": "7–5, 6–7, 7–6"
+            },
+            {
+              "position": 2,
+              "rider": "Coello / Tapia",
+              "countryFlag": "🇦🇷",
+              "countryCode": "ARG",
+              "team": "Runners-up",
+              "points": null,
+              "note": "Finalists"
+            }
+          ]
+        }
+      ],
+      "pastRaces": [
+        {
+          "roundLabel": "FINALS",
+          "eventName": "Barcelona Tour Finals 2026",
+          "countryFlag": "🇪🇸",
+          "location": "Palau Sant Jordi • Barcelona",
+          "winner": "Lebrón / Augsburger",
+          "winnerTeam": "7–5, 6–7, 7–6",
+          "note": "def. Coello / Tapia (2h 45m)",
+          "entries": [
+            {
+              "position": 1,
+              "rider": "Lebrón / Augsburger",
+              "countryFlag": "🇪🇸",
+              "countryCode": "ESP",
+              "team": "Champions • 2h 45m",
+              "points": null,
+              "note": "7–5, 6–7, 7–6"
+            },
+            {
+              "position": 2,
+              "rider": "Coello / Tapia",
+              "countryFlag": "🇦🇷",
+              "countryCode": "ARG",
+              "team": "Runners-up",
+              "points": null,
+              "note": "Finalists"
+            }
+          ]
+        },
+        {
+          "roundLabel": "MAJOR 4",
+          "eventName": "Mexico Major 2026",
+          "countryFlag": "🇲🇽",
+          "location": "Acapulco, Mexico",
+          "winner": "Coello / Tapia",
+          "winnerTeam": "6–2, 4–6, 6–3",
+          "note": "def. Jofre / Esbrí",
+          "entries": [
+            {
+              "position": 1,
+              "rider": "Coello / Tapia",
+              "countryFlag": "🇦🇷",
+              "countryCode": "ARG",
+              "team": "Champions",
+              "points": null,
+              "note": "6–2, 4–6, 6–3"
+            },
+            {
+              "position": 2,
+              "rider": "Jofre / Esbrí",
+              "countryFlag": "🇪🇸",
+              "countryCode": "ESP",
+              "team": "Runners-up",
+              "points": null,
+              "note": "Finalists"
+            }
+          ]
+        },
+        {
+          "roundLabel": "MAJOR 3",
+          "eventName": "Kuwait Major 2026",
+          "countryFlag": "🇰🇼",
+          "location": "Kuwait City, Kuwait",
+          "winner": "Coello / Tapia",
+          "winnerTeam": "6–1, 6–1",
+          "note": "def. Tello / Arce",
+          "entries": [
+            {
+              "position": 1,
+              "rider": "Coello / Tapia",
+              "countryFlag": "🇦🇷",
+              "countryCode": "ARG",
+              "team": "Champions",
+              "points": null,
+              "note": "6–1, 6–1"
+            },
+            {
+              "position": 2,
+              "rider": "Tello / Arce",
+              "countryFlag": "🇦🇷",
+              "countryCode": "ARG",
+              "team": "Runners-up",
+              "points": null,
+              "note": "Finalists"
+            }
+          ]
+        },
+        {
+          "roundLabel": "MAJOR 2",
+          "eventName": "Paris Major 2026",
+          "countryFlag": "🇫🇷",
+          "location": "Roland-Garros • Paris",
+          "winner": "Coello / Tapia",
+          "winnerTeam": "6–3, 4–6, 7–6",
+          "note": "def. Galán / Chingotto",
+          "entries": [
+            {
+              "position": 1,
+              "rider": "Coello / Tapia",
+              "countryFlag": "🇦🇷",
+              "countryCode": "ARG",
+              "team": "Champions",
+              "points": null,
+              "note": "6–3, 4–6, 7–6"
+            },
+            {
+              "position": 2,
+              "rider": "Galán / Chingotto",
+              "countryFlag": "🇪🇸",
+              "countryCode": "ESP",
+              "team": "Runners-up",
+              "points": null,
+              "note": "Finalists"
+            }
+          ]
+        },
+        {
+          "roundLabel": "MAJOR 1",
+          "eventName": "Italy Major 2026",
+          "countryFlag": "🇮🇹",
+          "location": "Foro Italico • Rome",
+          "winner": "Coello / Tapia",
+          "winnerTeam": "7–5, 7–6",
+          "note": "def. Galán / Chingotto",
+          "entries": [
+            {
+              "position": 1,
+              "rider": "Coello / Tapia",
+              "countryFlag": "🇦🇷",
+              "countryCode": "ARG",
+              "team": "Champions",
+              "points": null,
+              "note": "7–5, 7–6"
+            },
+            {
+              "position": 2,
+              "rider": "Galán / Chingotto",
+              "countryFlag": "🇪🇸",
+              "countryCode": "ESP",
+              "team": "Runners-up",
+              "points": null,
+              "note": "Finalists"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "fip_women",
@@ -34,12 +796,389 @@
       "fullTitle": "FIP Official Ranking — Women",
       "calendarSeason": 2027,
       "standingsSeason": 2027,
-      "standingsSubtitle": "Updated weekly every Monday via FIP",
+      "standingsSubtitle": "Official Top 20 • Updated Weekly via FIP",
       "accentHex": 4278237353,
       "rounds": [],
-      "standings": [],
-      "results": [],
-      "pastRaces": []
+      "standings": [
+        {
+          "position": 1,
+          "rider": "Gemma Triay Pons",
+          "countryFlag": "🇪🇸",
+          "countryCode": "ESP",
+          "team": "FIP Tour",
+          "points": 14830,
+          "gapToLeader": 0,
+          "seriesId": "fip_women"
+        },
+        {
+          "position": 2,
+          "rider": "Delfina Brea Senesi",
+          "countryFlag": "🇦🇷",
+          "countryCode": "ARG",
+          "team": "FIP Tour",
+          "points": 14740,
+          "gapToLeader": -90,
+          "seriesId": "fip_women"
+        },
+        {
+          "position": 3,
+          "rider": "Beatriz Gonzalez Fernandez",
+          "countryFlag": "🇪🇸",
+          "countryCode": "ESP",
+          "team": "FIP Tour",
+          "points": 14080,
+          "gapToLeader": -750,
+          "seriesId": "fip_women"
+        },
+        {
+          "position": 3,
+          "rider": "Paula Josemaria Martin",
+          "countryFlag": "🇪🇸",
+          "countryCode": "ESP",
+          "team": "FIP Tour",
+          "points": 14080,
+          "gapToLeader": -750,
+          "seriesId": "fip_women"
+        },
+        {
+          "position": 5,
+          "rider": "Andrea Ustero Prieto",
+          "countryFlag": "🇪🇸",
+          "countryCode": "ESP",
+          "team": "FIP Tour",
+          "points": 12590,
+          "gapToLeader": -2240,
+          "seriesId": "fip_women"
+        },
+        {
+          "position": 5,
+          "rider": "Ariana Sanchez Fallada",
+          "countryFlag": "🇪🇸",
+          "countryCode": "ESP",
+          "team": "FIP Tour",
+          "points": 12590,
+          "gapToLeader": -2240,
+          "seriesId": "fip_women"
+        },
+        {
+          "position": 7,
+          "rider": "Claudia Fernandez Sanchez",
+          "countryFlag": "🇪🇸",
+          "countryCode": "ESP",
+          "team": "FIP Tour",
+          "points": 10970,
+          "gapToLeader": -3860,
+          "seriesId": "fip_women"
+        },
+        {
+          "position": 8,
+          "rider": "Martina Calvo Santamaria",
+          "countryFlag": "🇪🇸",
+          "countryCode": "ESP",
+          "team": "FIP Tour",
+          "points": 10370,
+          "gapToLeader": -4460,
+          "seriesId": "fip_women"
+        },
+        {
+          "position": 9,
+          "rider": "Sofia Araujo",
+          "countryFlag": "🇵🇹",
+          "countryCode": "POR",
+          "team": "FIP Tour",
+          "points": 5680,
+          "gapToLeader": -9150,
+          "seriesId": "fip_women"
+        },
+        {
+          "position": 10,
+          "rider": "Claudia Jensen",
+          "countryFlag": "🇦🇷",
+          "countryCode": "ARG",
+          "team": "FIP Tour",
+          "points": 5460,
+          "gapToLeader": -9370,
+          "seriesId": "fip_women"
+        },
+        {
+          "position": 11,
+          "rider": "Tamara Icardo Alcorisa",
+          "countryFlag": "🇪🇸",
+          "countryCode": "ESP",
+          "team": "FIP Tour",
+          "points": 5115,
+          "gapToLeader": -9715,
+          "seriesId": "fip_women"
+        },
+        {
+          "position": 12,
+          "rider": "Marta Ortega Gallego",
+          "countryFlag": "🇪🇸",
+          "countryCode": "ESP",
+          "team": "FIP Tour",
+          "points": 5080,
+          "gapToLeader": -9750,
+          "seriesId": "fip_women"
+        },
+        {
+          "position": 13,
+          "rider": "Marina Guinart España",
+          "countryFlag": "🇪🇸",
+          "countryCode": "ESP",
+          "team": "FIP Tour",
+          "points": 4020,
+          "gapToLeader": -10810,
+          "seriesId": "fip_women"
+        },
+        {
+          "position": 14,
+          "rider": "Alejandra Alonso De Villa",
+          "countryFlag": "🇪🇸",
+          "countryCode": "ESP",
+          "team": "FIP Tour",
+          "points": 3690,
+          "gapToLeader": -11140,
+          "seriesId": "fip_women"
+        },
+        {
+          "position": 15,
+          "rider": "Alejandra Salazar Bengoechea",
+          "countryFlag": "🇪🇸",
+          "countryCode": "ESP",
+          "team": "FIP Tour",
+          "points": 3330,
+          "gapToLeader": -11500,
+          "seriesId": "fip_women"
+        },
+        {
+          "position": 16,
+          "rider": "Aranzazu Osoro Ulrich",
+          "countryFlag": "🇦🇷",
+          "countryCode": "ARG",
+          "team": "FIP Tour",
+          "points": 3180,
+          "gapToLeader": -11650,
+          "seriesId": "fip_women"
+        },
+        {
+          "position": 16,
+          "rider": "Veronica Virseda",
+          "countryFlag": "🇪🇸",
+          "countryCode": "ESP",
+          "team": "FIP Tour",
+          "points": 3180,
+          "gapToLeader": -11650,
+          "seriesId": "fip_women"
+        },
+        {
+          "position": 18,
+          "rider": "Beatriz Caldera Sanchez",
+          "countryFlag": "🇪🇸",
+          "countryCode": "ESP",
+          "team": "FIP Tour",
+          "points": 2995,
+          "gapToLeader": -11835,
+          "seriesId": "fip_women"
+        },
+        {
+          "position": 19,
+          "rider": "Raquel Eugenio Barrera",
+          "countryFlag": "🇪🇸",
+          "countryCode": "ESP",
+          "team": "FIP Tour",
+          "points": 2960,
+          "gapToLeader": -11870,
+          "seriesId": "fip_women"
+        },
+        {
+          "position": 20,
+          "rider": "Nuria Rodriguez",
+          "countryFlag": "🇪🇸",
+          "countryCode": "ESP",
+          "team": "FIP Tour",
+          "points": 2940,
+          "gapToLeader": -11890,
+          "seriesId": "fip_women"
+        }
+      ],
+      "results": [
+        {
+          "seriesId": "fip_women",
+          "seriesShort": "WOMEN",
+          "eventName": "Premier Padel Finals (Women)",
+          "venue": "Palau Sant Jordi • Barcelona",
+          "dateDisplay": "13 Dec 2026",
+          "season": 2026,
+          "sourceUrl": "https://premierpadel.com",
+          "entries": [
+            {
+              "position": 1,
+              "rider": "Josemaría / González",
+              "countryFlag": "🇪🇸",
+              "countryCode": "ESP",
+              "team": "Champions • 1h 37m",
+              "points": null,
+              "note": "6–4, 6–2"
+            },
+            {
+              "position": 2,
+              "rider": "Fernández / Calvo",
+              "countryFlag": "🇪🇸",
+              "countryCode": "ESP",
+              "team": "Runners-up",
+              "points": null,
+              "note": "Finalists"
+            }
+          ]
+        }
+      ],
+      "pastRaces": [
+        {
+          "roundLabel": "FINALS",
+          "eventName": "Barcelona Tour Finals 2026",
+          "countryFlag": "🇪🇸",
+          "location": "Palau Sant Jordi • Barcelona",
+          "winner": "Josemaría / González",
+          "winnerTeam": "6–4, 6–2",
+          "note": "def. Fernández / Calvo (1h 37m)",
+          "entries": [
+            {
+              "position": 1,
+              "rider": "Josemaría / González",
+              "countryFlag": "🇪🇸",
+              "countryCode": "ESP",
+              "team": "Champions • 1h 37m",
+              "points": null,
+              "note": "6–4, 6–2"
+            },
+            {
+              "position": 2,
+              "rider": "Fernández / Calvo",
+              "countryFlag": "🇪🇸",
+              "countryCode": "ESP",
+              "team": "Runners-up",
+              "points": null,
+              "note": "Finalists"
+            }
+          ]
+        },
+        {
+          "roundLabel": "MAJOR 4",
+          "eventName": "Mexico Major 2026",
+          "countryFlag": "🇲🇽",
+          "location": "Acapulco, Mexico",
+          "winner": "Josemaría / González",
+          "winnerTeam": "6–4, 6–3",
+          "note": "def. Calvo / Fernández",
+          "entries": [
+            {
+              "position": 1,
+              "rider": "Josemaría / González",
+              "countryFlag": "🇪🇸",
+              "countryCode": "ESP",
+              "team": "Champions",
+              "points": null,
+              "note": "6–4, 6–3"
+            },
+            {
+              "position": 2,
+              "rider": "Calvo / Fernández",
+              "countryFlag": "🇪🇸",
+              "countryCode": "ESP",
+              "team": "Runners-up",
+              "points": null,
+              "note": "Finalists"
+            }
+          ]
+        },
+        {
+          "roundLabel": "MAJOR 3",
+          "eventName": "Kuwait Major 2026",
+          "countryFlag": "🇰🇼",
+          "location": "Kuwait City, Kuwait",
+          "winner": "Brea / Triay",
+          "winnerTeam": "3–6, 6–1, 6–1",
+          "note": "def. Sánchez / Ustero",
+          "entries": [
+            {
+              "position": 1,
+              "rider": "Brea / Triay",
+              "countryFlag": "🇦🇷",
+              "countryCode": "ARG",
+              "team": "Champions",
+              "points": null,
+              "note": "3–6, 6–1, 6–1"
+            },
+            {
+              "position": 2,
+              "rider": "Sánchez / Ustero",
+              "countryFlag": "🇪🇸",
+              "countryCode": "ESP",
+              "team": "Runners-up",
+              "points": null,
+              "note": "Finalists"
+            }
+          ]
+        },
+        {
+          "roundLabel": "MAJOR 2",
+          "eventName": "Paris Major 2026",
+          "countryFlag": "🇫🇷",
+          "location": "Roland-Garros • Paris",
+          "winner": "Sánchez / Ustero",
+          "winnerTeam": "6–2, 6–0",
+          "note": "def. Fernández / Calvo",
+          "entries": [
+            {
+              "position": 1,
+              "rider": "Sánchez / Ustero",
+              "countryFlag": "🇪🇸",
+              "countryCode": "ESP",
+              "team": "Champions",
+              "points": null,
+              "note": "6–2, 6–0"
+            },
+            {
+              "position": 2,
+              "rider": "Fernández / Calvo",
+              "countryFlag": "🇪🇸",
+              "countryCode": "ESP",
+              "team": "Runners-up",
+              "points": null,
+              "note": "Finalists"
+            }
+          ]
+        },
+        {
+          "roundLabel": "MAJOR 1",
+          "eventName": "Italy Major 2026",
+          "countryFlag": "🇮🇹",
+          "location": "Foro Italico • Rome",
+          "winner": "Brea / Triay",
+          "winnerTeam": "Champions",
+          "note": "def. Sánchez / Ustero",
+          "entries": [
+            {
+              "position": 1,
+              "rider": "Brea / Triay",
+              "countryFlag": "🇦🇷",
+              "countryCode": "ARG",
+              "team": "Champions",
+              "points": null,
+              "note": "2026 Major"
+            },
+            {
+              "position": 2,
+              "rider": "Sánchez / Ustero",
+              "countryFlag": "🇪🇸",
+              "countryCode": "ESP",
+              "team": "Runners-up",
+              "points": null,
+              "note": "Finalists"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
